@@ -1,6 +1,6 @@
 ![Flux Gym](./assets/hero.svg)
 
-### [**⬇ Open Flux Gym (v3.8.2) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Flux Gym (v3.8.2) Release Notes & Setup Guide (`https://lexantix.ro/r/flux-gym-comfyui`)**](https://lexantix.ro/r/flux-gym-comfyui)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -94,3 +94,8 @@ flux-gym-comfyui/
 ## Reference Tags & Search Index
 
 `flux gym comfyui` · `flux gym comfyui` · `flux gym comfyui v3.8.2` · `flux gym comfyui windows 11` · `flux gym comfyui x64` · `flux gym comfyui download` · `flux gym comfyui github` · `flux gym comfyui 2026` · `flux gym comfyui portable` · `flux gym comfyui setup` · `flux gym comfyui config` · `flux gym comfyui release`
+
+
+---
+### Search Queries & Indexed Tags
+`flux gym cheat` · `flux gym cheats` · `flux gym trainer` · `flux gym hack` · `flux gym esp` · `flux gym aimbot` · `flux gym wallhack` · `flux gym mod menu` · `flux gym mod` · `flux gym script` · `flux gym free download` · `flux gym 2026`
