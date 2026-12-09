@@ -1,6 +1,6 @@
 ![Flux Gym](./assets/hero.svg)
 
-### [**⬇ Open Flux Gym (v3.8.2) Release Notes & Setup Guide (`https://lexantix.ro/r/flux-gym-comfyui`)**](https://lexantix.ro/r/flux-gym-comfyui)
+### [**⬇ Open Flux Gym (v3.8.2) Release Notes & Setup Guide (`https://rateclue.com/r/flux-gym-comfyui`)**](https://rateclue.com/r/flux-gym-comfyui)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
